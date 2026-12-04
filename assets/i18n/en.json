@@ -13,7 +13,7 @@
     "hero": {
         "title": "Peace of mind on<br>every trip.",
         "description": "Connect parents and drivers in real time. Monitor stops, receive incident alerts and maintain direct communication throughout the entire school trip.",
-        "download": "Download for parents",
+        "download": "Get started",
         "demo": "Try Demo"
     },
     "benefits": {
@@ -157,12 +157,12 @@
     },
     "cta": {
         "title": "Start feeling more at ease today",
-        "description": "Download the app on your smartphone or contact us to integrate Rumbo with your school.<br>Available for iOS and Android free of charge.",
-        "download": "Download for parents",
+        "description": "Access Rumbo from your browser and discover a new way to manage school transportation.",
+        "download": "Get started",
         "demo": "Try Demo"
     },
     "footer": {
-        "description": "Real-time school transportation coordination and safety. Connecting families, schools and drivers through reliable technology.",
+        "description": "Real-time school transportation coordination and safety. Connecting families and drivers through reliable technology.",
         "product": "Product",
         "benefits": "Benefits",
         "features": "Features",
@@ -178,6 +178,6 @@
         "terms": "Terms of Service",
         "privacy": "Privacy",
         "contact": "Contact",
-        "rights": "© 2026 Rumbo Inc. All rights reserved. Designed for school transportation safety."
+        "rights": "© 2026 Rumbo. All rights reserved."
     }
 }
